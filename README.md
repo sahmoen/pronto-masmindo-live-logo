@@ -1,0 +1,1 @@
+# pronto-masmindo-live-logo
